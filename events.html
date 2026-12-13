@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events | EventHive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">✦</span> Event<span>Hive</span></a
+        ><button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links">
+          <a href="index.html">Home</a
+          ><a class="active" href="events.html">Events</a
+          ><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a
+          ><a class="nav-cta" href="register.html"
+            >Register now <span>↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero container">
+        <p class="eyebrow">FIND YOUR THING</p>
+        <h1>Pick your<br /><span>adventure.</span></h1>
+        <p>
+          From front-row energy to friendly competition, there's a place for
+          everyone.
+        </p>
+      </section>
+      <section class="section container">
+        <div class="filter-row">
+          <div>
+            <p class="eyebrow">THE LINE-UP</p>
+            <h2>Festival events</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter events">
+            <button class="filter-btn active" data-filter="all">All</button
+            ><button class="filter-btn" data-filter="music">Music</button
+            ><button class="filter-btn" data-filter="creative">Creative</button
+            ><button class="filter-btn" data-filter="tech">Tech</button
+            ><button class="filter-btn" data-filter="games">Games</button>
+          </div>
+        </div>
+        <div class="event-grid listing-grid">
+          <article class="event-card event-purple" data-category="music">
+            <div class="event-top">
+              <span class="event-tag">MUSIC</span
+              ><span class="event-number">01</span>
+            </div>
+            <div class="event-emoji">🎤</div>
+            <h3>Soundwave</h3>
+            <p>
+              Solo singing, bands and acoustic performances. Bring the stage to
+              life.
+            </p>
+            <div class="event-details">
+              <span>📅 Day 1 · 11:00 AM</span><span>📍 Main stage</span>
+            </div>
+            <div class="event-foot">
+              <span>Individual / Team</span
+              ><a href="register.html?event=Soundwave">Register ↗</a>
+            </div>
+          </article>
+          <article class="event-card event-orange" data-category="creative">
+            <div class="event-top">
+              <span class="event-tag">DANCE</span
+              ><span class="event-number">02</span>
+            </div>
+            <div class="event-emoji">🪩</div>
+            <h3>Move & Groove</h3>
+            <p>
+              Showcase your best moves in solo, duo and group dance battles.
+            </p>
+            <div class="event-details">
+              <span>📅 Day 1 · 2:00 PM</span><span>📍 Open arena</span>
+            </div>
+            <div class="event-foot">
+              <span>Solo / Team</span
+              ><a href="register.html?event=Move%20%26%20Groove">Register ↗</a>
+            </div>
+          </article>
+          <article class="event-card event-blue" data-category="tech">
+            <div class="event-top">
+              <span class="event-tag">TECH</span
+              ><span class="event-number">03</span>
+            </div>
+            <div class="event-emoji">💡</div>
+            <h3>Buildathon</h3>
+            <p>
+              Collaborate, prototype and pitch a solution to a real-world
+              problem.
+            </p>
+            <div class="event-details">
+              <span>📅 Day 2 · 9:30 AM</span><span>📍 Innovation lab</span>
+            </div>
+            <div class="event-foot">
+              <span>Team of 2–4</span
+              ><a href="register.html?event=Buildathon">Register ↗</a>
+            </div>
+          </article>
+          <article class="event-card event-green" data-category="games">
+            <div class="event-top">
+              <span class="event-tag">GAMES</span
+              ><span class="event-number">04</span>
+            </div>
+            <div class="event-emoji">🎮</div>
+            <h3>Game On</h3>
+            <p>Compete in friendly digital and tabletop gaming challenges.</p>
+            <div class="event-details">
+              <span>📅 Day 3 · 10:00 AM</span><span>📍 Activity zone</span>
+            </div>
+            <div class="event-foot">
+              <span>Individual</span
+              ><a href="register.html?event=Game%20On">Register ↗</a>
+            </div>
+          </article>
+          <article class="event-card event-pink" data-category="creative">
+            <div class="event-top">
+              <span class="event-tag">ART</span
+              ><span class="event-number">05</span>
+            </div>
+            <div class="event-emoji">🎨</div>
+            <h3>Canvas Clash</h3>
+            <p>Make a statement with colour, imagination and a blank canvas.</p>
+            <div class="event-details">
+              <span>📅 Day 2 · 1:00 PM</span><span>📍 Art studio</span>
+            </div>
+            <div class="event-foot">
+              <span>Individual</span
+              ><a href="register.html?event=Canvas%20Clash">Register ↗</a>
+            </div>
+          </article>
+          <article class="event-card event-yellow" data-category="music">
+            <div class="event-top">
+              <span class="event-tag">OPEN MIC</span
+              ><span class="event-number">06</span>
+            </div>
+            <div class="event-emoji">🎙️</div>
+            <h3>Mic Drop</h3>
+            <p>
+              Poetry, comedy, storytelling — the mic is yours for five minutes.
+            </p>
+            <div class="event-details">
+              <span>📅 Day 3 · 3:00 PM</span><span>📍 Courtyard</span>
+            </div>
+            <div class="event-foot">
+              <span>Individual</span
+              ><a href="register.html?event=Mic%20Drop">Register ↗</a>
+            </div>
+          </article>
+        </div>
+        <div class="schedule-block">
+          <div>
+            <p class="eyebrow">PLAN YOUR DAY</p>
+            <h2>Festival schedule</h2>
+          </div>
+          <div class="schedule-list">
+            <div class="schedule-day">
+              <strong>DAY 01</strong><span>Soundwave · 11:00 AM</span
+              ><span>Move & Groove · 2:00 PM</span>
+            </div>
+            <div class="schedule-day">
+              <strong>DAY 02</strong><span>Buildathon · 9:30 AM</span
+              ><span>Canvas Clash · 1:00 PM</span>
+            </div>
+            <div class="schedule-day">
+              <strong>DAY 03</strong><span>Game On · 10:00 AM</span
+              ><span>Mic Drop · 3:00 PM</span>
+            </div>
+          </div>
+          <p class="small-note">
+            * Sample schedule for the project demo. Update dates, timings and
+            venues with official college details.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">✦</span> Event<span>Hive</span></a
+        >
+        <p>
+          Made for the moments that matter. ©
+          <span class="year"></span> EventHive.
+        </p>
+        <a href="contact.html">Get in touch ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>

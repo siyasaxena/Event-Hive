@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | EventHive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">✦</span> Event<span>Hive</span></a
+        ><button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links">
+          <a href="index.html">Home</a><a href="events.html">Events</a
+          ><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a
+          ><a class="nav-cta active-cta" href="register.html"
+            >Register now <span>↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero container">
+        <p class="eyebrow">SAVE YOUR SPOT</p>
+        <h1>You're one step<br />from <span>the fun.</span></h1>
+        <p>Fill in your details and choose the event you want to join.</p>
+      </section>
+      <section class="section container form-layout">
+        <div class="form-aside">
+          <div class="aside-sticker">✳</div>
+          <p class="eyebrow">GOOD TO KNOW</p>
+          <h2>Show up.<br />Stand out.</h2>
+          <p>
+            Use your active college email and double-check your event selection.
+            This demo stores registrations in this browser only.
+          </p>
+          <div class="aside-detail">
+            <span>01</span>
+            <div>
+              <strong>One form</strong
+              ><small>Register for one event at a time.</small>
+            </div>
+          </div>
+          <div class="aside-detail">
+            <span>02</span>
+            <div>
+              <strong>Quick confirmation</strong
+              ><small>See an on-screen confirmation after submitting.</small>
+            </div>
+          </div>
+        </div>
+        <form class="portal-form" id="registrationForm" novalidate>
+          <p class="eyebrow">REGISTRATION FORM</p>
+          <h2>Let's get you in.</h2>
+          <div class="form-grid">
+            <label
+              >Full name<input
+                type="text"
+                name="name"
+                placeholder="e.g. Aanya Sharma"
+                required
+                minlength="2" /></label
+            ><label
+              >College email<input
+                type="email"
+                name="email"
+                placeholder="you@college.edu"
+                required /></label
+            ><label
+              >Roll number<input
+                type="text"
+                name="roll"
+                placeholder="e.g. 23CSE104"
+                required /></label
+            ><label
+              >Phone number<input
+                type="tel"
+                name="phone"
+                placeholder="10-digit mobile number"
+                pattern="[0-9]{10}"
+                required /></label
+            ><label class="full-field"
+              >Choose an event<select name="event" id="eventSelect" required>
+                <option value="">Select an event</option>
+                <option>Soundwave</option>
+                <option>Move & Groove</option>
+                <option>Buildathon</option>
+                <option>Game On</option>
+                <option>Canvas Clash</option>
+                <option>Mic Drop</option>
+              </select></label
+            ><label class="full-field"
+              >Any note for the organisers?
+              <span class="optional">(optional)</span
+              ><textarea
+                name="note"
+                rows="3"
+                placeholder="Team details, accessibility needs, or a question..."
+              ></textarea>
+            </label>
+          </div>
+          <label class="check-label"
+            ><input type="checkbox" name="consent" required /><span
+              >I confirm that the information above is correct.</span
+            ></label
+          ><button class="button button-primary submit-button" type="submit">
+            Submit registration <span>↗</span>
+          </button>
+          <p
+            class="form-message"
+            id="registrationMessage"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">✦</span> Event<span>Hive</span></a
+        >
+        <p>
+          Made for the moments that matter. ©
+          <span class="year"></span> EventHive.
+        </p>
+        <a href="contact.html">Get in touch ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>

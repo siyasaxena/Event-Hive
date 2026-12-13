@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | EventHive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">✦</span> Event<span>Hive</span></a
+        ><button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links">
+          <a href="index.html">Home</a><a href="events.html">Events</a
+          ><a href="gallery.html">Gallery</a
+          ><a class="active" href="contact.html">Contact</a
+          ><a class="nav-cta" href="register.html"
+            >Register now <span>↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero container">
+        <p class="eyebrow">WE'RE ALL EARS</p>
+        <h1>Let's talk<br /><span>festival.</span></h1>
+        <p>
+          Questions about an event, registration or volunteering? Send the team
+          a message.
+        </p>
+      </section>
+      <section class="section container contact-layout">
+        <div class="contact-info">
+          <p class="eyebrow">REACH THE CREW</p>
+          <h2>Here to help.</h2>
+          <p>
+            For this demo, the contact details below are placeholders. Replace
+            them with official college festival contact information.
+          </p>
+          <div class="contact-line">
+            <span>✉</span>
+            <div>
+              <small>EMAIL</small><strong>festivals@yourcollege.edu</strong>
+            </div>
+          </div>
+          <div class="contact-line">
+            <span>⌖</span>
+            <div>
+              <small>LOCATION</small><strong>Your College Campus, India</strong>
+            </div>
+          </div>
+          <div class="contact-line">
+            <span>◷</span>
+            <div>
+              <small>HELP DESK HOURS</small
+              ><strong>Monday–Friday · 10 AM–4 PM</strong>
+            </div>
+          </div>
+        </div>
+        <form class="portal-form" id="contactForm" novalidate>
+          <p class="eyebrow">SEND A MESSAGE</p>
+          <h2>What's on your mind?</h2>
+          <label
+            >Your name<input
+              type="text"
+              name="name"
+              placeholder="Your name"
+              required
+              minlength="2" /></label
+          ><label
+            >Email address<input
+              type="email"
+              name="email"
+              placeholder="you@college.edu"
+              required /></label
+          ><label
+            >Subject<input
+              type="text"
+              name="subject"
+              placeholder="How can we help?"
+              required /></label
+          ><label
+            >Message<textarea
+              name="message"
+              rows="5"
+              placeholder="Write your message..."
+              required
+              minlength="10"
+            ></textarea></label
+          ><button class="button button-primary submit-button" type="submit">
+            Send message <span>↗</span>
+          </button>
+          <p
+            class="form-message"
+            id="contactMessage"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">✦</span> Event<span>Hive</span></a
+        >
+        <p>
+          Made for the moments that matter. ©
+          <span class="year"></span> EventHive.
+        </p>
+        <a href="contact.html">Get in touch ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>
